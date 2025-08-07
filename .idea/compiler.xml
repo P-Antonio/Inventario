@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <excludeFromCompile>
+      <directory url="file://$PROJECT_DIR$/../Kafka/src/main/resources/archetype-resources" includeSubdirectories="true" />
+      <directory url="file://$PROJECT_DIR$/Kafka/src/main/resources/archetype-resources" includeSubdirectories="true" />
+      <directory url="file://$PROJECT_DIR$/Eventos-Kafka/src/main/resources/archetype-resources" includeSubdirectories="true" />
+    </excludeFromCompile>
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Config-server" />
+        <module name="EurekaServer" />
+        <module name="Eventos-Kafka" />
+        <module name="MyGranProyecto" />
+        <module name="Spring-Gateway" />
+        <module name="EmpresaInnova" />
+      </profile>
+      <profile name="Annotation profile for my-Project" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/unknown/lombok-unknown.jar" />
+        </processorPath>
+        <module name="Outh2" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Oauth2Security" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Config-server" options="-parameters" />
+      <module name="EmpresaInnova" options="-parameters" />
+      <module name="EurekaServer" options="-parameters" />
+      <module name="Eventos-Kafka" options="-parameters" />
+      <module name="MyGranProyecto" options="-parameters" />
+      <module name="Oauth2Security" options="-parameters" />
+      <module name="Outh2" options="-parameters" />
+      <module name="Spring-Gateway" options="-parameters" />
+    </option>
+  </component>
+</project>

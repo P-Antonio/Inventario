@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Spring-Gateway
+  cloud:
+    config:
+      enable: true
+      uri: http://localhost:8888
